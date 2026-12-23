@@ -138,7 +138,8 @@ type: inNavBar
     <div class='cfbgrid'>
       {% for proj in site.data.projects.inactive %}
         <div class='thumb cfbcol-4'>
-          <b>{% if proj.url %}<a href="{{ proj.url }}">{{ proj.name }}</a>{% else %}{{ proj.name }}{% endif %}</b><br>
+          {% assign proj_link = proj.url | default: proj.repository %}
+          <b>{% if proj_link %}<a href="{{ proj_link }}">{{ proj.name }}</a>{% else %}{{ proj.name }}{% endif %}</b><br>
         </div>
       {% endfor %}
     </div>

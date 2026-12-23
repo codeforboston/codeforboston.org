@@ -8,7 +8,7 @@ type: inNavBar
 {: .t-section-headline }
 # Code Of Conduct
 
-## Community expectations
+## Community Expectations
 
 The Code for Boston community expects that Code for Boston network activities, events, and digital forums:
 

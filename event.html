@@ -22,9 +22,9 @@ type: inNavBar
     {% endif %}
         {% for event in events %}
     <div itemscope itemtype="http://schema.org/Event">
-        <h3><a href="{{event.url}}"><span itemprop="name" >{{ event.name }}</span>- <span itemprop="startDate">{{ event.date }}</span></a></h3>
+        <h3>{% if event.url %}<a href="{{ event.url }}">{% endif %}<span itemprop="name">{{ event.name }}</span> – <span itemprop="startDate">{{ event.date }}</span>{% if event.url %}</a>{% endif %}</h3>
         <p><i itemprop="location">{{ event.location }}</i></p>
-        <div itemprop="description">{{ event.description | markdownify }}</div>
+        {% if event.description %}<div itemprop="description">{{ event.description | markdownify }}</div>{% endif %}
     </div>
         {% endfor %}
     </section>

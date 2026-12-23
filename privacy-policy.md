@@ -8,7 +8,7 @@ layout: page
 
 CodeforBoston.org is a nonprofit website run by volunteers from Code for Boston, which is fiscally sponsored by Code for America Labs, Inc. This Privacy Policy describes how we collect, use, and protect your personal information on our websites, including the Code for Boston website. By submitting your personal information on our websites, you agree to the terms in this Privacy Policy. If you do not agree with these terms, please do not use our websites.
 
-### Overview
+## Overview
 We collect information from you when you visit and take actions on our website. We use this information to provide the services you’ve requested.
 We use cookies (such as those stored by Google Analytics) to provide a better experience and improve our website.
 We will not knowingly disclose or sell your personal information to any third party, except as provided in this privacy policy.
@@ -31,7 +31,7 @@ We use this information to understand how the codeforboston.org website is used,
 
 We will not collect personal information from you without your knowledge and consent, except in a few limited circumstances as described in this policy.
 
-### Signing up to our mailing list
+## Signing Up to Our Mailing List
 We use SendGrid to manage our mailing list.
 
 When you sign up to our mailing list using our sign-up form, your personal data will be transferred to SendGrid and processed by SendGrid.
