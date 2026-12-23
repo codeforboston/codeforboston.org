@@ -11,6 +11,9 @@
   flex-wrap: wrap;
 }
 
+// Bootstrap 4 recolours .btn-primary and .btn-secondary while pressed, with
+// :not(:disabled):not(.disabled):active selectors, so each button repeats that
+// state below to keep its own colours.
 %btn {
   font-size: 1.2rem;
   padding: 0.75em 1.5em;
@@ -24,6 +27,15 @@
   margin-top: 0;
   margin-bottom: 1rem;
   display: inline-block;
+
+  &:not(:disabled):not(.disabled):active {
+    border-color: transparent;
+    border-bottom-color: rgba(0, 0, 0, 0.2);
+  }
+
+  &:not(:disabled):not(.disabled):active:focus {
+    box-shadow: 0px 2px 2px 0px rgba(0, 0, 0, 0.2);
+  }
 }
 
 .btn-default,
@@ -44,8 +56,10 @@ a.btn-primary {
   background: $brand-color;
   color: $white-color;
   &:hover,
-  &:focus {
+  &:focus,
+  &:not(:disabled):not(.disabled):active {
     background: darken($brand-color, 10%);
+    color: $white-color;
   }
 }
 
@@ -55,7 +69,8 @@ a.btn-secondary {
   background: $blue-color;
   color: $white-color;
   &:hover,
-  &:focus {
+  &:focus,
+  &:not(:disabled):not(.disabled):active {
     background: darken($blue-color, 12%);
     color: $white-color;
   }

@@ -14,7 +14,18 @@
 
   a { color: $sky; }
   a:hover { color: lighten($sky, 12%); }
-  :focus-visible { outline-color: $sky; }
+  // A full outline, since Firefox and Safari ignore outline-color on an auto ring
+  :focus-visible {
+    outline: 3px solid $sky;
+    outline-offset: 2px;
+  }
+
+  // $sky is only about 1.6:1 against $ink, so colour alone can't mark a link
+  // (WCAG 1.4.1). Underline every link outside buttons.
+  main a:not([class*="btn"]):not(.cta),
+  .site-footer a {
+    text-decoration: underline;
+  }
 
   blockquote { color: #a8a2b8; }
 
@@ -33,10 +44,29 @@
     color: $purple-color;
 
     &:hover,
+    &:focus,
+    &:not(:disabled):not(.disabled):active {
+      background: darken($lantern, 10%);
+      color: $purple-color;
+    }
+  }
+
+  // Purple banners and calls to action get the same swap as .btn-primary
+  .hero a.cta {
+    background: $lantern;
+    color: $purple-color;
+
+    &:hover,
     &:focus {
       background: darken($lantern, 10%);
       color: $purple-color;
     }
+  }
+
+  .hacknight-banner {
+    background: $surface;
+    color: $ink;
+    border-top: 4px solid $lantern;
   }
 
   .site-footer {
@@ -44,9 +74,7 @@
     color: $ink;
   }
 
-  .project,
-  .card,
-  .card--map {
+  .project {
     background-color: $surface;
     border-color: $edge;
   }
@@ -64,11 +92,16 @@
     background-color: $surface;
   }
 
-  // The syntax colors are made for white, so code is plain text here
-  .highlight,
-  .highlight * {
+  // The syntax colours are made for white, so code is plain text here. The
+  // token rules in _syntax-highlighting.scss go up to (0,3,0), hence !important.
+  .highlight {
     color: $ink;
-    background: transparent;
+    background-color: $surface;
+  }
+
+  .highlight * {
+    color: $ink !important;
+    background-color: transparent !important;
   }
 
   input,
@@ -78,7 +111,4 @@
     background-color: $surface;
     border: 1px solid $edge;
   }
-
-  .hero h5 { color: $ink; }
-  .walkthrough-list li:before { color: $lantern; }
 }
