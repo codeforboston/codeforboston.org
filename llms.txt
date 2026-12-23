@@ -1,0 +1,24 @@
+---
+---
+# Code for Boston
+
+> A volunteer civic technology group in Greater Boston. Anyone can join, whether or not they write code.
+
+## How to get started
+
+- Hack nights are every Tuesday at 7 p.m. Eastern.
+- New member orientation is on the 1st and 3rd Tuesdays of the month, in person or on Zoom. Start with one of those.
+- The 2nd, 4th and 5th Tuesdays are on Zoom only.
+- In person: Cambridge Innovation Center, 4th floor café, 1 Broadway, Cambridge, MA 02142.
+- RSVP on Meetup, join Slack and read the Code of Conduct before attending.
+
+## Links
+
+- [Get started]({{ site.url }}/get-started/): schedule, orientation agenda and first-night steps
+- [Meetup]({{ site.meetup_url }}): upcoming dates and RSVP
+- [Zoom registration]({{ site.zoom_url }}): join online
+- [Slack]({{ site.slack_url }}): chat with members
+- [Code of Conduct]({{ site.url }}/code-of-conduct/)
+- [Projects]({{ site.url }}/projects/): current volunteer projects
+- [GitHub]({{ site.github_url }})
+- Email: {{ site.email }}
