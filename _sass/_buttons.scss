@@ -1,6 +1,16 @@
 /**
  *  Buttons
  */
+// The browser's own ring is drawn in white on buttons, invisible on a white page
+:focus-visible {
+  outline: 3px solid $blue-color;
+  outline-offset: 2px;
+}
+
+.btn-group {
+  flex-wrap: wrap;
+}
+
 %btn {
   font-size: 1.2rem;
   padding: 0.75em 1.5em;

@@ -5,8 +5,10 @@
 
   <body>
 
+    <a class="sr-only sr-only-focusable d-block p-2" href="#main">Skip to content</a>
+
     {% include header.html %}
-    <main>
+    <main id="main" tabindex="-1">
       <div class="page-content">
         {{ content }}
       </div>
