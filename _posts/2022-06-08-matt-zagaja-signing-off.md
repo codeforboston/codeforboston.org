@@ -10,7 +10,7 @@ I am proud of the legacy I have left. Working with the organizing team we develo
 
 Over the next few weeks the rest of the organizing team will be sharing updates and changes they will be making to transition. If you have been attending Code for Boston for a while they may ask for your help. If they do, I hope you will say yes. Volunteering on the organizing team may be a different experience, but it is rewarding and impactful. It is worth doing.
 
-If you want to stay in touch the quips and links you typically see me share in this newsletter will be on my [blog](https://www.zagaja.com/) and [twitter](https://www.twitter.com/). You can [email me](mailto:mattz@codeforboston.org). I am still in Boston, and hope to see you around!
+If you want to stay in touch the quips and links you typically see me share in this newsletter will be on my [blog](https://www.zagaja.com/) and [twitter](https://x.com/mzagaja). You can [email me](mailto:mattz@codeforboston.org). I am still in Boston, and hope to see you around!
 
 -Matt
 

@@ -26,6 +26,7 @@ defaults:
     values:
       layout: post
 # NOTE:If you change the below donate_url you should also update the URL here: https://github.com/codeforboston/.github/FUNDING.yml
+# and in the redirect_to of donate.html
 donate_url: https://opencollective.com/code-for-boston/donate?interval=oneTime&amount=20&name=&legalName=&email=
 hackpad_url: https://codeforboston.hackpad.com/
 twitter_url: https://twitter.com/codeforboston
