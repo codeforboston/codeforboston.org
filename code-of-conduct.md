@@ -34,7 +34,7 @@ Code for Boston reserves the right to remove anyone in violation of these polici
 
 All Code for Boston network activities, events, and digital forums  and their staff, presenters, and participants are held to an anti-harassment policy, included below.
 
-In addition to governing our own events by this policy, Code for Boston will only collaborate with groups that offer an anti-harassment policy to their attendees, or are willing to implement one. For information on how to offer an anti-harassment policy to your group, see this guide.
+In addition to governing our own events by this policy, Code for Boston will only collaborate with groups that offer an anti-harassment policy to their attendees, or are willing to implement one. For information on how to offer an anti-harassment policy to your group, see [Code for America's guide to using the Code of Conduct and Anti-Harassment Policy](https://docs.google.com/document/d/1Zg2FDt7awgfCmdcbzMwKHMb1A7KDOhs_z7ibCb3TLLQ/edit).
 
 Code for Boston is dedicated to providing a harassment-free experience for everyone regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age, religion, or any other identifying characteristics. We do not tolerate harassment of staff, presenters, or participants in any form. Sexual language and imagery is not appropriate for any Code for Boston event or network activity, including talks.
 
@@ -78,6 +78,6 @@ Default contact information for Code for Boston events.
 
  - Boston Police, non-emergency: [617.343.4200](tel:6173434200)
  - Boston Emergency Medical Services: [617.343.2367](tel:6173432367)
- - Boston-Area Sexual Assault Resources: [http://www.barcc.org/help/services/](http://www.barcc.org/help/services/)
+ - Boston-Area Sexual Assault Resources: [https://barcc.org/get-help/](https://barcc.org/get-help/)
  - Boston-Area Sexual Assault Hotline: [800.841.8371](tel:8008418371)
- - Metro Cab (Local Taxi) [617.782.5500](tel:6177825500): [http://boston-cab.com/](http://boston-cab.com/)
+ - Metro Cab (Local Taxi) [617.782.5500](tel:6177825500): [https://www.boston-cab.com/](https://www.boston-cab.com/)
