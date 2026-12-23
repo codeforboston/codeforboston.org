@@ -34,7 +34,7 @@ Code for Boston reserves the right to remove anyone in violation of these polici
 
 All Code for Boston network activities, events, and digital forums  and their staff, presenters, and participants are held to an anti-harassment policy, included below.
 
-In addition to governing our own events by this policy, Code for Boston will only collaborate with groups that offer an anti-harassment policy to their attendees, or are willing to implement one. For information on how to offer an anti-harassment policy to your group, see [Code for America's guide to using the Code of Conduct and Anti-Harassment Policy](https://docs.google.com/document/d/1Zg2FDt7awgfCmdcbzMwKHMb1A7KDOhs_z7ibCb3TLLQ/edit).
+In addition to governing our own events by this policy, Code for Boston will only collaborate with groups that offer an anti-harassment policy to their attendees, or are willing to implement one.
 
 Code for Boston is dedicated to providing a harassment-free experience for everyone regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age, religion, or any other identifying characteristics. We do not tolerate harassment of staff, presenters, or participants in any form. Sexual language and imagery is not appropriate for any Code for Boston event or network activity, including talks.
 
