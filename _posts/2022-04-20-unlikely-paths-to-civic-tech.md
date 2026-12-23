@@ -24,7 +24,7 @@ What was your path to civic tech?
 - [Chewy is hiring engineers and more in Boston and beyond!](https://careers.chewy.com/us/en/search-results?keywords=engineer&p=ChIJGzE9DS1l44kRoOhiASS_fHg&location=Boston,%20MA,%20USA)
 
 ## Events:
-- April 20-21: [ODSC East 2022 | Open Data Science Conference](https://odsc.com/boston/#register)
+- April 20-21: [ODSC East 2022 \| Open Data Science Conference](https://odsc.com/boston/#register)
 - April 26: [Suffolk’s Legal Innovation and Technology (LIT) Lab](https://suffolklitlab.org/events/lookahead/)
 - April 29: Join us for a panel discussion on what it takes to make interactions with government less of a burden. 
 [Nava is a public benefit corporation creating software to improve how our government serves people.](https://www.navapbc.com/time-tax-event/)
