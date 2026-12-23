@@ -35,32 +35,33 @@ type: inNavBar
                   </div>
               </div>
               <div class="col-sm-9 col-12">
+                  <dl class="project-details">
                   {% if proj.repository %}
                   <div class="row">
-                      <div class="col-sm-4 col-12">
-                          <strong>Code Repository</strong>
-                      </div>
-                      <div class="col-sm-8 col-12 break-word">
-                          <a href="{{proj.repository}}" target="project">GitHub</a>
-                      </div>
+                      <dt class="col-sm-4 col-12">
+                          Code Repository
+                      </dt>
+                      <dd class="col-sm-8 col-12 break-word">
+                          <a href="{{proj.repository}}" target="project">GitHub<span class="sr-only"> repository for {{proj.name}}</span></a>
+                      </dd>
                   </div>
                   {% endif %}
                   {% if proj.technologies %}
                   <div class="row">
-                      <div class="col-sm-4 col-12">
-                          <strong>Technologies</strong>
-                      </div>
-                      <div class="col-sm-8 col-12">
+                      <dt class="col-sm-4 col-12">
+                          Technologies
+                      </dt>
+                      <dd class="col-sm-8 col-12">
                           {{proj.technologies}}
-                      </div>
+                      </dd>
                   </div>
                   {% endif %}
                   {% if proj.partner %}
                   <div class="row">
-                      <div class="col-sm-4 col-12">
-                          <strong>Partner</strong>
-                      </div>
-                      <div class="col-sm-8 col-12">
+                      <dt class="col-sm-4 col-12">
+                          Partner
+                      </dt>
+                      <dd class="col-sm-8 col-12">
                           {% for partner in proj.partner %}
                           <div>
                               {% if partner.url %}
@@ -72,45 +73,46 @@ type: inNavBar
                               {% endif %}
                           </div>
                           {% endfor %}
-                      </div>
+                      </dd>
                   </div>
                   {% endif %}
                   {% if proj.lead %}
                   <div class="row">
-                      <div class="col-sm-4 col-12">
-                          <strong>Lead</strong>
-                      </div>
-                      <div class="col-sm-8 col-12">
+                      <dt class="col-sm-4 col-12">
+                          Lead
+                      </dt>
+                      <dd class="col-sm-8 col-12">
                           {% if proj.leadUrl %}<a href="{{proj.leadUrl}}" target="project">{% endif %}
                               {{proj.lead}}
                           {% if proj.leadUrl %}</a>{% endif %}
-                      </div>
+                      </dd>
                   </div>
                   {% endif %}
                   {% if proj.slackChannel %}
                   <div class="row">
-                      <div class="col-sm-4 col-12">
-                          <strong>Slack Channel</strong>
-                      </div>
-                      <div class="col-sm-8 col-12">
+                      <dt class="col-sm-4 col-12">
+                          Slack Channel
+                      </dt>
+                      <dd class="col-sm-8 col-12">
                           <a href="https://cfb-public.slack.com/app_redirect?cteam={{ site.slack_team_id }}&channel={{ proj.slackChannel}}">
                               #{{ proj.slackChannel }}
                           </a>
-                      </div>
+                      </dd>
                   </div>
                   {% endif %}
                   {% if proj.hangoutsSlug or proj.hangoutsLink %}
                   <div class="row">
-                      <div class="col-sm-4 col-12">
-                          <strong>Video Chat</strong>
-                      </div>
-                      <div class="col-sm-8 col-12">
+                      <dt class="col-sm-4 col-12">
+                          Video Chat
+                      </dt>
+                      <dd class="col-sm-8 col-12">
                           <a href="{% if proj.hangoutsSlug %}/rooms/{{ proj.hangoutsSlug }}{% else %}{{ proj.hangoutsLink }}{% endif %}">
-                              Join
+                              Join<span class="sr-only"> the {{proj.name}} video chat</span>
                           </a>
-                      </div>
+                      </dd>
                   </div>
                   {% endif %}
+                  </dl>
                   <div class="row spacer-10">
                       <div class="col-12"></div>
                   </div>
@@ -131,12 +133,13 @@ type: inNavBar
 
   <section>
     <h2 class="">Sampler of Completed Projects</h2>
-    <p>You can view all the projects we've ever done on <a href="{{site.github_url}}" target="_blank">GitHub</a>.</p>
+    <p>You can view all the projects we've ever done on <a href="{{site.github_url}}" target="_blank">GitHub<span class="sr-only"> (opens in a new tab)</span></a>.</p>
 
     <div class='cfbgrid'>
       {% for proj in site.data.projects.inactive %}
         <div class='thumb cfbcol-4'>
-          <b><a href="{{ proj.url }}">{{ proj.name }}</a></b><br>
+          {% assign proj_link = proj.url | default: proj.repository %}
+          <b>{% if proj_link %}<a href="{{ proj_link }}">{{ proj.name }}</a>{% else %}{{ proj.name }}{% endif %}</b><br>
         </div>
       {% endfor %}
     </div>

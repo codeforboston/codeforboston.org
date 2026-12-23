@@ -1,8 +1,8 @@
 # Code For Boston Website
 
-This is a pretty standard [Jekyll](https://jekyllrb.com/) website at http://www.codeforboston.org/; there are a number of datasets in `_data` that build various lists displayed on the site.
+This is a pretty standard [Jekyll](https://jekyllrb.com/) website at https://www.codeforboston.org/; there are a number of datasets in `_data` that build various lists displayed on the site.
 
-Please be sure to read our [Code of Conduct](http://www.codeforboston.org/code-of-conduct/). CFB is a [Code for America Brigade](http://www.codeforamerica.org/brigade/about).
+Please be sure to read our [Code of Conduct](https://www.codeforboston.org/code-of-conduct/). CFB is a [Code for America Brigade](http://www.codeforamerica.org/brigade/about).
 
 ## I want to build the website locally. How do I do that?
 
@@ -92,4 +92,4 @@ LiveReload address: http://127.0.0.1:35729
 
 ## Deploy to codeforboston.org
 
-This site is hosted via [GitHub Pages](https://pages.github.com/), so all you need to do to deploy is to push updates to the `master` branch in GitHub. Within minutes, http://www.codeforboston.org/ will reflect the new changes.
+This site is hosted via [GitHub Pages](https://pages.github.com/), so all you need to do to deploy is to push updates to the `master` branch in GitHub. Within minutes, https://www.codeforboston.org/ will reflect the new changes.

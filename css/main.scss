@@ -67,6 +67,12 @@ a:hover {
   color: #4883a5;
 }
 
+// Links inside running text need a cue besides colour (WCAG 1.4.1)
+main p a,
+main li a {
+  text-decoration: underline;
+}
+
 h1 {
   font-weight: bold;
 }
@@ -184,6 +190,18 @@ h3 {
   border-width: 1px;
   border-style: solid;
   background-color: #f5f5f5;
+}
+// Label/value rows on project cards
+.project-details {
+  margin: 0;
+
+  dt {
+    font-weight: bold;
+  }
+
+  dd {
+    margin-bottom: 0;
+  }
 }
 .em {
   font-style: italic;

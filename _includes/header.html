@@ -13,9 +13,9 @@
       </picture>
     </a>
 
-    <nav class="site-nav">
+    <nav class="site-nav" aria-label="Main">
       <div class="trigger">
-        <nav class="page-links">
+        <div class="page-links">
           <ul class="list-unstyled">
             {% for page in site.pages %} {% if page.title and page.type ==
             'inNavBar' %}
@@ -27,14 +27,14 @@
             {% endif %} {% endfor %}
             <li>
               <a
-                href="https://opencollective.com/code-for-boston/donate?interval=oneTime&amount=20&name=&legalName=&email="
+                href="{{ '/donate/' | relative_url }}"
                 class="btn-primary btn--small"
               >
                 Donate
               </a>
             </li>
           </ul>
-        </nav>
+        </div>
       </div>
     </nav>
   </div>

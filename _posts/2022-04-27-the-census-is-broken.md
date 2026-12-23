@@ -25,8 +25,8 @@ The Metropolitan Area Planning Council (MAPC) seeks a Civic Technologist to lead
 ## Project Updates
 ### Mattapan Mapping
 * Convert tools into react this week.
-### [Police Data Trust](http://www.nationalpolicedata.org)
+### [Police Data Trust](https://www.nationalpolicedata.org)
 * In process of doing discovery, finishing it up.
 * Doing bug stomping.
 * Getting clarity on what next phase will look like.
-* Just [launched their website](http://www.nationalpolicedata.org)!
+* Just [launched their website](https://www.nationalpolicedata.org)!

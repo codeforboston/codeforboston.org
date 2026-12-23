@@ -1,3 +1,10 @@
+.post-date {
+  font-family: $headline-font-family;
+  font-size: $base-font-size;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
 .card {
   margin-bottom: 1rem;
   box-shadow: 0 0 6px 1px rgba(0, 0, 0, 0.2);
