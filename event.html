@@ -17,12 +17,14 @@ type: inNavBar
     <section>
     <h2>Upcoming events</h2>
     {% assign events = site.data.events.active %}
-    {% if events == nil or events.size == 0 %}
+    {% comment %}A file of only comments loads as false, so count with the size filter{% endcomment %}
+    {% assign event_count = events | size %}
+    {% if event_count == 0 %}
     <p>There are no upcoming events listed right now. Check back soon, or join us at a <a href="{{ site.meetup_url }}">Tuesday hack night</a>.</p>
     {% endif %}
         {% for event in events %}
     <div itemscope itemtype="http://schema.org/Event">
-        <h3>{% if event.url %}<a href="{{ event.url }}">{% endif %}<span itemprop="name">{{ event.name }}</span> – <span itemprop="startDate">{{ event.date }}</span>{% if event.url %}</a>{% endif %}</h3>
+        <h3>{% if event.url %}<a href="{{ event.url }}">{% endif %}<span itemprop="name">{{ event.name }}</span> – {% if event.start_date %}<time itemprop="startDate" datetime="{{ event.start_date }}">{{ event.date }}</time>{% else %}<span>{{ event.date }}</span>{% endif %}{% if event.url %}</a>{% endif %}</h3>
         <p><i itemprop="location">{{ event.location }}</i></p>
         {% if event.description %}<div itemprop="description">{{ event.description | markdownify }}</div>{% endif %}
     </div>

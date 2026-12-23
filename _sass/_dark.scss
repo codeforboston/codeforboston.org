@@ -21,7 +21,9 @@
   }
 
   // Links inside running text are underlined in both themes by the
-  // `main p a, main li a` rule in css/main.scss ($sky on $ink is ~1.6:1).
+  // `main p a, main li a` rule in css/main.scss. Keep it: $sky links and
+  // $ink body text differ by only ~1.6:1, so colour alone can't mark a link
+  // (WCAG 1.4.1).
 
   blockquote { color: #a8a2b8; }
 
@@ -45,24 +47,6 @@
       background: darken($lantern, 10%);
       color: $purple-color;
     }
-  }
-
-  // Purple banners and calls to action get the same swap as .btn-primary
-  .hero a.cta {
-    background: $lantern;
-    color: $purple-color;
-
-    &:hover,
-    &:focus {
-      background: darken($lantern, 10%);
-      color: $purple-color;
-    }
-  }
-
-  .hacknight-banner {
-    background: $surface;
-    color: $ink;
-    border-top: 4px solid $lantern;
   }
 
   .site-footer {

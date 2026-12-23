@@ -25,9 +25,6 @@ defaults:
       type: posts
     values:
       layout: post
-# NOTE:If you change the below donate_url you should also update the URL here: https://github.com/codeforboston/.github/FUNDING.yml
-# and in the redirect_to of donate.html
-donate_url: https://opencollective.com/code-for-boston/donate?interval=oneTime&amount=20&name=&legalName=&email=
 hackpad_url: https://codeforboston.hackpad.com/
 twitter_url: https://twitter.com/codeforboston
 threads_url: https://www.threads.com/@codeforboston
@@ -41,7 +38,7 @@ slack_url: https://inviter.co/cfb-slack
 youtube_url: https://www.youtube.com/c/codeforboston
 facebook_url: https://www.facebook.com/codeforboston/
 instagram_url: https://www.instagram.com/codeforboston/
-linkedin_url: https://www.linkedin.com/company/code-for-boston
+linkedin_url: https://www.linkedin.com/company/37895818
 newsletter_url: https://eepurl.com/5UcLX
 bluesky_url: https://bsky.app/profile/codeforboston.bsky.social
 
