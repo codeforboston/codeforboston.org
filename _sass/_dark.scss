@@ -16,10 +16,6 @@
   a:hover { color: lighten($sky, 12%); }
   :focus-visible { outline-color: $sky; }
 
-  // Color alone barely separates links from the text around them
-  main p a,
-  main li a { text-decoration: underline; }
-
   blockquote { color: #a8a2b8; }
 
   // The style guide's white swatch keeps its dark label

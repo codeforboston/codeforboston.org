@@ -8,7 +8,9 @@ type: inNavBar
 {: .t-section-headline }
 # Code Of Conduct
 
-## The Code for Boston community expects that Code for Boston network activities, events, and digital forums:
+## Community expectations
+
+The Code for Boston community expects that Code for Boston network activities, events, and digital forums:
 
 - Are a safe and respectful environment for all participants.
 - Are a place where people are free to fully express their identities.
@@ -53,17 +55,16 @@ This policy is based on several other policies, including the Ohio LinuxFest ant
 {: .l-pad--top }
 ## Email Template for Anti-Harassment Reporting
 
-**SUBJECT**: Safe Space alert at [EVENT NAME]
-
-
-I am writing because of harassment at a Code for Boston event, [NAME, PLACE, DATE OF EVENT].
-
-You can reach me at [CONTACT INFO]. Thank you.
-
-Default contact information for Code for Boston events.
+> **SUBJECT**: Safe Space alert at [EVENT NAME]
+>
+> I am writing because of harassment at a Code for Boston event, [NAME, PLACE, DATE OF EVENT].
+>
+> You can reach me at [CONTACT INFO]. Thank you.
 
 {: .l-pad--top }
 ## Code for Boston Brigade Core Team & Organizers
+
+Default contact information for Code for Boston events.
 
 <ul>
   <li>Whole team: <a href="mailto:hello@codeforboston.org">hello@codeforboston.org</a></li>
@@ -78,5 +79,5 @@ Default contact information for Code for Boston events.
  - Boston Police, non-emergency: [617.343.4200](tel:6173434200)
  - Boston Emergency Medical Services: [617.343.2367](tel:6173432367)
  - Boston-Area Sexual Assault Resources: [http://www.barcc.org/help/services/](http://www.barcc.org/help/services/)
- - Boston-Area Sexual Assault Hotline: [800.841.8371](8008418371)
+ - Boston-Area Sexual Assault Hotline: [800.841.8371](tel:8008418371)
  - Metro Cab (Local Taxi) [617.782.5500](tel:6177825500): [http://boston-cab.com/](http://boston-cab.com/)

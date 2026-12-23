@@ -6,7 +6,7 @@ layout: page
 
 <h1 class="t-section-headline">Latest Updates</h1>
 <h2>{{ site.posts[0].title }}</h2>
-<h4>{{ site.posts[0].date | date_to_long_string: "ordinal", "US" }}</h4>
+<p class="t-h4"><time datetime="{{ site.posts[0].date | date_to_xmlschema }}">{{ site.posts[0].date | date_to_long_string: "ordinal", "US" }}</time></p>
 
 <section>
   <br>
