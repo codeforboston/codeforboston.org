@@ -1,0 +1,88 @@
+// Follows the device setting. Imported last so it wins over the light styles.
+@media screen and (prefers-color-scheme: dark) {
+  $night: #17131f;
+  $surface: #221c2e;
+  $edge: #3d3452;
+  $ink: #ece9f2;
+  $sky: #7cc4f0;
+  $lantern: #fcd20e;
+
+  body {
+    color: $ink;
+    background-color: $night;
+  }
+
+  a { color: $sky; }
+  a:hover { color: lighten($sky, 12%); }
+  :focus-visible { outline-color: $sky; }
+
+  // Color alone barely separates links from the text around them
+  main p a,
+  main li a { text-decoration: underline; }
+
+  blockquote { color: #a8a2b8; }
+
+  // The style guide's white swatch keeps its dark label
+  .bg-white { color: $black-color; }
+
+  .site-header {
+    border-top-color: $lantern;
+    border-bottom-color: $edge;
+  }
+
+  // Purple disappears into the background, so yellow takes its place
+  .btn-primary,
+  a.btn-primary {
+    background: $lantern;
+    color: $purple-color;
+
+    &:hover,
+    &:focus {
+      background: darken($lantern, 10%);
+      color: $purple-color;
+    }
+  }
+
+  .site-footer {
+    background: $surface;
+    color: $ink;
+  }
+
+  .project,
+  .card,
+  .card--map {
+    background-color: $surface;
+    border-color: $edge;
+  }
+
+  .thumb,
+  hr,
+  pre,
+  code {
+    border-color: $edge;
+  }
+
+  pre,
+  code {
+    color: $ink;
+    background-color: $surface;
+  }
+
+  // The syntax colors are made for white, so code is plain text here
+  .highlight,
+  .highlight * {
+    color: $ink;
+    background: transparent;
+  }
+
+  input,
+  select,
+  textarea {
+    color: $ink;
+    background-color: $surface;
+    border: 1px solid $edge;
+  }
+
+  .hero h5 { color: $ink; }
+  .walkthrough-list li:before { color: $lantern; }
+}

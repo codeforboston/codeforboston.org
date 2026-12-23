@@ -1,10 +1,16 @@
 <header class="site-header">
   <div class="wrapper">
     <a class="logo" href="{{ site.baseurl }}/">
-      <img
-        src="{{ '/img/cfb-logo/cfb-logo-stacked-dark.png' | prepend: site.baseurl }}"
-        alt="{{ site.title }}"
-      />
+      <picture>
+        <source
+          srcset="{{ '/img/cfb-logo/cfb-logo-stacked-light.png' | prepend: site.baseurl }}"
+          media="(prefers-color-scheme: dark)"
+        />
+        <img
+          src="{{ '/img/cfb-logo/cfb-logo-stacked-dark.png' | prepend: site.baseurl }}"
+          alt="{{ site.title }}"
+        />
+      </picture>
     </a>
 
     <nav class="site-nav">
