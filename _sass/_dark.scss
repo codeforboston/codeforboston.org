@@ -20,12 +20,8 @@
     outline-offset: 2px;
   }
 
-  // $sky is only about 1.6:1 against $ink, so colour alone can't mark a link
-  // (WCAG 1.4.1). Underline every link outside buttons.
-  main a:not([class*="btn"]):not(.cta),
-  .site-footer a {
-    text-decoration: underline;
-  }
+  // Links inside running text are underlined in both themes by the
+  // `main p a, main li a` rule in css/main.scss ($sky on $ink is ~1.6:1).
 
   blockquote { color: #a8a2b8; }
 
